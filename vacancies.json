@@ -1,0 +1,769 @@
+[
+  {
+    "id": "131788518",
+    "premium": false,
+    "name": "Бэкэнд-разработчик на Python",
+    "department": null,
+    "has_test": false,
+    "response_letter_required": false,
+    "area": {
+      "id": "1",
+      "name": "Москва",
+      "url": "https://api.hh.ru/areas/1"
+    },
+    "salary": null,
+    "salary_range": null,
+    "type": {
+      "id": "open",
+      "name": "Открытая"
+    },
+    "address": {
+      "city": "Москва",
+      "street": "Ленинградское шоссе",
+      "building": "37к2",
+      "lat": 55.831777,
+      "lng": 37.484101,
+      "description": null,
+      "raw": "Москва, Ленинградское шоссе, 37к2",
+      "metro": {
+        "station_name": "Балтийская",
+        "line_name": "МЦК",
+        "station_id": "95.543",
+        "line_id": "95",
+        "lat": 55.825833,
+        "lng": 37.496111
+      },
+      "metro_stations": [
+        {
+          "station_name": "Балтийская",
+          "line_name": "МЦК",
+          "station_id": "95.543",
+          "line_id": "95",
+          "lat": 55.825833,
+          "lng": 37.496111
+        },
+        {
+          "station_name": "Водный стадион",
+          "line_name": "Замоскворецкая",
+          "station_id": "2.29",
+          "line_id": "2",
+          "lat": 55.838978,
+          "lng": 37.487515
+        },
+        {
+          "station_name": "Войковская",
+          "line_name": "Замоскворецкая",
+          "station_id": "2.30",
+          "line_id": "2",
+          "lat": 55.818923,
+          "lng": 37.497791
+        },
+        {
+          "station_name": "Покровское",
+          "line_name": "МЦД-2",
+          "station_id": "132.736",
+          "line_id": "132",
+          "lat": 55.814247,
+          "lng": 37.47678
+        }
+      ],
+      "id": "19770607"
+    },
+    "response_url": null,
+    "sort_point_distance": null,
+    "published_at": "2026-04-02T14:59:17+0300",
+    "created_at": "2026-04-02T14:59:17+0300",
+    "archived": false,
+    "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=131788518",
+    "show_contacts": true,
+    "insider_interview": null,
+    "url": "https://api.hh.ru/vacancies/131788518?host=hh.ru",
+    "alternate_url": "https://hh.ru/vacancy/131788518",
+    "relations": [],
+    "employer": {
+      "id": "11336922",
+      "name": "Йолка",
+      "url": "https://api.hh.ru/employers/11336922",
+      "alternate_url": "https://hh.ru/employer/11336922",
+      "logo_urls": {
+        "original": "https://img.hhcdn.ru/employer-logo-original-round/6892644.png",
+        "90": "https://img.hhcdn.ru/employer-logo-round/6892646.png",
+        "240": "https://img.hhcdn.ru/employer-logo-round/6892647.png"
+      },
+      "vacancies_url": "https://api.hh.ru/vacancies?employer_id=11336922",
+      "country_id": 1,
+      "accredited_it_employer": true,
+      "trusted": true
+    },
+    "snippet": {
+      "requirement": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext>. Понимание FastAPI и Pydantic (валидация данных, сериализация). Умение работать с асинхронностью в <highlighttext>Python</highlighttext>. ",
+      "responsibility": "Yolka WMS — собственная система управления складом. Yolka Label — решение для маркировки товаров по стандартам Честного Знака. Yolka TMS и LCT..."
+    },
+    "contacts": null,
+    "schedule": {
+      "id": "fullDay",
+      "name": "Полный день"
+    },
+    "working_days": [],
+    "working_time_intervals": [],
+    "working_time_modes": [],
+    "accept_temporary": false,
+    "fly_in_fly_out_duration": [],
+    "work_format": [
+      {
+        "id": "ON_SITE",
+        "name": "На месте работодателя"
+      }
+    ],
+    "working_hours": [
+      {
+        "id": "HOURS_8",
+        "name": "8 часов"
+      }
+    ],
+    "work_schedule_by_days": [
+      {
+        "id": "FIVE_ON_TWO_OFF",
+        "name": "5/2"
+      }
+    ],
+    "accept_labor_contract": false,
+    "civil_law_contracts": [],
+    "night_shifts": false,
+    "professional_roles": [
+      {
+        "id": "96",
+        "name": "Программист, разработчик"
+      }
+    ],
+    "accept_incomplete_resumes": true,
+    "experience": {
+      "id": "between3And6",
+      "name": "От 3 до 6 лет"
+    },
+    "employment": {
+      "id": "full",
+      "name": "Полная занятость"
+    },
+    "employment_form": {
+      "id": "FULL",
+      "name": "Полная"
+    },
+    "internship": false,
+    "adv_response_url": null,
+    "is_adv_vacancy": false,
+    "adv_context": null
+  },
+  {
+    "id": "131781689",
+    "premium": false,
+    "name": "Python-разработчик",
+    "department": null,
+    "has_test": false,
+    "response_letter_required": false,
+    "area": {
+      "id": "1",
+      "name": "Москва",
+      "url": "https://api.hh.ru/areas/1"
+    },
+    "salary": null,
+    "salary_range": null,
+    "type": {
+      "id": "open",
+      "name": "Открытая"
+    },
+    "address": {
+      "city": "Москва",
+      "street": "улица Сергея Макеева",
+      "building": "13",
+      "lat": 55.763346,
+      "lng": 37.551241,
+      "description": null,
+      "raw": "Москва, улица Сергея Макеева, 13",
+      "metro": {
+        "station_name": "Улица 1905 года",
+        "line_name": "Таганско-Краснопресненская",
+        "station_id": "7.146",
+        "line_id": "7",
+        "lat": 55.763944,
+        "lng": 37.562271
+      },
+      "metro_stations": [
+        {
+          "station_name": "Улица 1905 года",
+          "line_name": "Таганско-Краснопресненская",
+          "station_id": "7.146",
+          "line_id": "7",
+          "lat": 55.763944,
+          "lng": 37.562271
+        }
+      ],
+      "id": "17410116"
+    },
+    "response_url": null,
+    "sort_point_distance": null,
+    "published_at": "2026-04-02T13:04:15+0300",
+    "created_at": "2026-04-02T13:04:15+0300",
+    "archived": false,
+    "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=131781689",
+    "branding": {
+      "type": "MAKEUP",
+      "tariff": null
+    },
+    "show_logo_in_search": true,
+    "show_contacts": false,
+    "insider_interview": null,
+    "url": "https://api.hh.ru/vacancies/131781689?host=hh.ru",
+    "alternate_url": "https://hh.ru/vacancy/131781689",
+    "relations": [],
+    "employer": {
+      "id": "1570348",
+      "name": "НПФ Газфонд пенсионные накопления",
+      "url": "https://api.hh.ru/employers/1570348",
+      "alternate_url": "https://hh.ru/employer/1570348",
+      "logo_urls": {
+        "original": "https://img.hhcdn.ru/employer-logo-original-round/2294007.jpeg",
+        "90": "https://img.hhcdn.ru/employer-logo-round/2294008.jpeg",
+        "240": "https://img.hhcdn.ru/employer-logo-round/2294009.jpeg"
+      },
+      "vacancies_url": "https://api.hh.ru/vacancies?employer_id=1570348",
+      "country_id": 1,
+      "accredited_it_employer": false,
+      "trusted": true
+    },
+    "snippet": {
+      "requirement": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 3х лет. Работа с асинхронным программированием (Fast API). Опыт написания мультипоточных приложений-расчетов. ",
+      "responsibility": "Автоматизация расчетов по 836-П (с нуля). Поддержка актуарного модуля и модуля МСФО 17."
+    },
+    "contacts": null,
+    "schedule": {
+      "id": "fullDay",
+      "name": "Полный день"
+    },
+    "working_days": [],
+    "working_time_intervals": [],
+    "working_time_modes": [],
+    "accept_temporary": false,
+    "fly_in_fly_out_duration": [],
+    "work_format": [
+      {
+        "id": "HYBRID",
+        "name": "Гибрид"
+      }
+    ],
+    "working_hours": [
+      {
+        "id": "HOURS_8",
+        "name": "8 часов"
+      }
+    ],
+    "work_schedule_by_days": [
+      {
+        "id": "FIVE_ON_TWO_OFF",
+        "name": "5/2"
+      }
+    ],
+    "accept_labor_contract": true,
+    "civil_law_contracts": [],
+    "night_shifts": false,
+    "professional_roles": [
+      {
+        "id": "96",
+        "name": "Программист, разработчик"
+      }
+    ],
+    "accept_incomplete_resumes": false,
+    "experience": {
+      "id": "between3And6",
+      "name": "От 3 до 6 лет"
+    },
+    "employment": {
+      "id": "full",
+      "name": "Полная занятость"
+    },
+    "employment_form": {
+      "id": "FULL",
+      "name": "Полная"
+    },
+    "internship": false,
+    "adv_response_url": null,
+    "is_adv_vacancy": false,
+    "adv_context": null
+  },
+  {
+    "id": "131732609",
+    "premium": false,
+    "name": "Python-разработчик",
+    "department": null,
+    "has_test": false,
+    "response_letter_required": false,
+    "area": {
+      "id": "1",
+      "name": "Москва",
+      "url": "https://api.hh.ru/areas/1"
+    },
+    "salary": {
+      "from": 100000,
+      "to": 100000,
+      "currency": "RUR",
+      "gross": false
+    },
+    "salary_range": {
+      "from": 100000,
+      "to": 100000,
+      "currency": "RUR",
+      "gross": false,
+      "mode": {
+        "id": "MONTH",
+        "name": "За месяц"
+      },
+      "frequency": {
+        "id": "TWICE_PER_MONTH",
+        "name": "Два раза в месяц"
+      }
+    },
+    "type": {
+      "id": "open",
+      "name": "Открытая"
+    },
+    "address": {
+      "city": "Москва",
+      "street": "улица Ленинская Слобода",
+      "building": "19",
+      "lat": 55.708029,
+      "lng": 37.652813,
+      "description": null,
+      "raw": "Москва, улица Ленинская Слобода, 19",
+      "metro": {
+        "station_name": "Автозаводская",
+        "line_name": "Замоскворецкая",
+        "station_id": "2.2",
+        "line_id": "2",
+        "lat": 55.706634,
+        "lng": 37.657008
+      },
+      "metro_stations": [
+        {
+          "station_name": "Автозаводская",
+          "line_name": "Замоскворецкая",
+          "station_id": "2.2",
+          "line_id": "2",
+          "lat": 55.706634,
+          "lng": 37.657008
+        },
+        {
+          "station_name": "Автозаводская",
+          "line_name": "МЦК",
+          "station_id": "95.530",
+          "line_id": "95",
+          "lat": 55.70631,
+          "lng": 37.66314
+        }
+      ],
+      "id": "37442"
+    },
+    "response_url": null,
+    "sort_point_distance": null,
+    "published_at": "2026-04-01T10:59:05+0300",
+    "created_at": "2026-04-01T10:59:05+0300",
+    "archived": false,
+    "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=131732609",
+    "show_contacts": false,
+    "insider_interview": null,
+    "url": "https://api.hh.ru/vacancies/131732609?host=hh.ru",
+    "alternate_url": "https://hh.ru/vacancy/131732609",
+    "relations": [],
+    "employer": {
+      "id": "539679",
+      "name": "НОВОТЕСТ, независимая экспертная компания",
+      "url": "https://api.hh.ru/employers/539679",
+      "alternate_url": "https://hh.ru/employer/539679",
+      "logo_urls": {
+        "original": "https://img.hhcdn.ru/employer-logo-original-round/575287.png",
+        "90": "https://img.hhcdn.ru/employer-logo-round/575288.png",
+        "240": "https://img.hhcdn.ru/employer-logo-round/575289.png"
+      },
+      "vacancies_url": "https://api.hh.ru/vacancies?employer_id=539679",
+      "country_id": 1,
+      "accredited_it_employer": false,
+      "trusted": true
+    },
+    "snippet": {
+      "requirement": "Опыт работы <highlighttext>Python</highlighttext>-<highlighttext>разработчиком</highlighttext> от 1 до 3 лет. Уверенное знание <highlighttext>Python</highlighttext>. Опыт разработки backend на FastAPI. Опыт работы с...",
+      "responsibility": "Разрабатывать backend-часть внутренних и клиентских проектов по автоматизации бизнес-задач. Участвовать в полном цикле разработки: от сбора и уточнения..."
+    },
+    "contacts": null,
+    "schedule": {
+      "id": "fullDay",
+      "name": "Полный день"
+    },
+    "working_days": [],
+    "working_time_intervals": [],
+    "working_time_modes": [],
+    "accept_temporary": false,
+    "fly_in_fly_out_duration": [],
+    "work_format": [
+      {
+        "id": "ON_SITE",
+        "name": "На месте работодателя"
+      },
+      {
+        "id": "HYBRID",
+        "name": "Гибрид"
+      }
+    ],
+    "working_hours": [
+      {
+        "id": "HOURS_8",
+        "name": "8 часов"
+      }
+    ],
+    "work_schedule_by_days": [
+      {
+        "id": "FIVE_ON_TWO_OFF",
+        "name": "5/2"
+      }
+    ],
+    "accept_labor_contract": true,
+    "civil_law_contracts": [],
+    "night_shifts": false,
+    "professional_roles": [
+      {
+        "id": "96",
+        "name": "Программист, разработчик"
+      }
+    ],
+    "accept_incomplete_resumes": false,
+    "experience": {
+      "id": "between1And3",
+      "name": "От 1 года до 3 лет"
+    },
+    "employment": {
+      "id": "full",
+      "name": "Полная занятость"
+    },
+    "employment_form": {
+      "id": "FULL",
+      "name": "Полная"
+    },
+    "internship": false,
+    "adv_response_url": null,
+    "is_adv_vacancy": false,
+    "adv_context": null
+  },
+  {
+    "id": "131774202",
+    "premium": false,
+    "name": "Python RPA разработчик",
+    "department": null,
+    "has_test": false,
+    "response_letter_required": false,
+    "area": {
+      "id": "1",
+      "name": "Москва",
+      "url": "https://api.hh.ru/areas/1"
+    },
+    "salary": null,
+    "salary_range": null,
+    "type": {
+      "id": "open",
+      "name": "Открытая"
+    },
+    "address": {
+      "city": "Москва",
+      "street": "2-я Магистральная улица",
+      "building": "18с22",
+      "lat": 55.762622,
+      "lng": 37.527175,
+      "description": null,
+      "raw": "Москва, 2-я Магистральная улица, 18с22",
+      "metro": {
+        "station_name": "Полежаевская",
+        "line_name": "Таганско-Краснопресненская",
+        "station_id": "7.114",
+        "line_id": "7",
+        "lat": 55.777201,
+        "lng": 37.517895
+      },
+      "metro_stations": [
+        {
+          "station_name": "Полежаевская",
+          "line_name": "Таганско-Краснопресненская",
+          "station_id": "7.114",
+          "line_id": "7",
+          "lat": 55.777201,
+          "lng": 37.517895
+        },
+        {
+          "station_name": "Тестовская",
+          "line_name": "МЦД-1",
+          "station_id": "131.702",
+          "line_id": "131",
+          "lat": 55.754292,
+          "lng": 37.531551
+        },
+        {
+          "station_name": "Шелепиха",
+          "line_name": "МЦК",
+          "station_id": "95.538",
+          "line_id": "95",
+          "lat": 55.7575,
+          "lng": 37.525556
+        },
+        {
+          "station_name": "Шелепиха",
+          "line_name": "Большая кольцевая линия",
+          "station_id": "97.602",
+          "line_id": "97",
+          "lat": 55.75723,
+          "lng": 37.52571
+        }
+      ],
+      "id": "11759382"
+    },
+    "response_url": null,
+    "sort_point_distance": null,
+    "published_at": "2026-04-02T11:22:30+0300",
+    "created_at": "2026-04-02T11:22:30+0300",
+    "archived": false,
+    "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=131774202",
+    "show_contacts": false,
+    "insider_interview": null,
+    "url": "https://api.hh.ru/vacancies/131774202?host=hh.ru",
+    "alternate_url": "https://hh.ru/vacancy/131774202",
+    "relations": [],
+    "employer": {
+      "id": "1876",
+      "name": "БорисХоф",
+      "url": "https://api.hh.ru/employers/1876",
+      "alternate_url": "https://hh.ru/employer/1876",
+      "logo_urls": {
+        "original": "https://img.hhcdn.ru/employer-logo-original/1391228.png",
+        "90": "https://img.hhcdn.ru/employer-logo/7184699.png",
+        "240": "https://img.hhcdn.ru/employer-logo/7184700.png"
+      },
+      "vacancies_url": "https://api.hh.ru/vacancies?employer_id=1876",
+      "country_id": 1,
+      "accredited_it_employer": false,
+      "trusted": true
+    },
+    "snippet": {
+      "requirement": "Уверенное владение <highlighttext>Python</highlighttext> (middle / middle+). Стек: Selenium, bs4, FastAPI, aiogram, pandas, XPath, SQL, Redis, git, Linux, LLM. ",
+      "responsibility": "Разработка и поддержка RPA решений (программных роботов) на <highlighttext>Python</highlighttext>. Разработка ТГ ботов и иных прикладных скриптов на <highlighttext>Python</highlighttext>. "
+    },
+    "contacts": null,
+    "schedule": {
+      "id": "fullDay",
+      "name": "Полный день"
+    },
+    "working_days": [],
+    "working_time_intervals": [],
+    "working_time_modes": [],
+    "accept_temporary": false,
+    "fly_in_fly_out_duration": [],
+    "work_format": [
+      {
+        "id": "HYBRID",
+        "name": "Гибрид"
+      }
+    ],
+    "working_hours": [
+      {
+        "id": "HOURS_8",
+        "name": "8 часов"
+      }
+    ],
+    "work_schedule_by_days": [
+      {
+        "id": "FIVE_ON_TWO_OFF",
+        "name": "5/2"
+      }
+    ],
+    "accept_labor_contract": true,
+    "civil_law_contracts": [],
+    "night_shifts": false,
+    "professional_roles": [
+      {
+        "id": "96",
+        "name": "Программист, разработчик"
+      }
+    ],
+    "accept_incomplete_resumes": false,
+    "experience": {
+      "id": "between1And3",
+      "name": "От 1 года до 3 лет"
+    },
+    "employment": {
+      "id": "full",
+      "name": "Полная занятость"
+    },
+    "employment_form": {
+      "id": "FULL",
+      "name": "Полная"
+    },
+    "internship": false,
+    "adv_response_url": null,
+    "is_adv_vacancy": false,
+    "adv_context": null
+  },
+  {
+    "id": "131744316",
+    "premium": false,
+    "name": "Python-разработчик",
+    "department": null,
+    "has_test": false,
+    "response_letter_required": false,
+    "area": {
+      "id": "1",
+      "name": "Москва",
+      "url": "https://api.hh.ru/areas/1"
+    },
+    "salary": null,
+    "salary_range": null,
+    "type": {
+      "id": "open",
+      "name": "Открытая"
+    },
+    "address": {
+      "city": "Москва",
+      "street": "Кутузовский проспект",
+      "building": null,
+      "lat": 55.734942,
+      "lng": 37.508715,
+      "description": null,
+      "raw": "Москва, Кутузовский проспект",
+      "metro": {
+        "station_name": "Парк Победы",
+        "line_name": "Арбатско-Покровская",
+        "station_id": "3.173",
+        "line_id": "3",
+        "lat": 55.735679,
+        "lng": 37.516865
+      },
+      "metro_stations": [
+        {
+          "station_name": "Парк Победы",
+          "line_name": "Арбатско-Покровская",
+          "station_id": "3.173",
+          "line_id": "3",
+          "lat": 55.735679,
+          "lng": 37.516865
+        },
+        {
+          "station_name": "Парк Победы",
+          "line_name": "Солнцевская",
+          "station_id": "133.470",
+          "line_id": "133",
+          "lat": 55.736478,
+          "lng": 37.514401
+        },
+        {
+          "station_name": "Поклонная",
+          "line_name": "МЦД-4",
+          "station_id": "136.899",
+          "line_id": "136",
+          "lat": 55.728333,
+          "lng": 37.511667
+        },
+        {
+          "station_name": "Фили",
+          "line_name": "МЦД-1",
+          "station_id": "131.703",
+          "line_id": "131",
+          "lat": 55.744263,
+          "lng": 37.514526
+        }
+      ],
+      "id": "24761878"
+    },
+    "response_url": null,
+    "sort_point_distance": null,
+    "published_at": "2026-04-01T14:23:02+0300",
+    "created_at": "2026-04-01T14:23:02+0300",
+    "archived": false,
+    "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=131744316",
+    "branding": {
+      "type": "MAKEUP",
+      "tariff": null
+    },
+    "show_logo_in_search": true,
+    "show_contacts": true,
+    "insider_interview": null,
+    "url": "https://api.hh.ru/vacancies/131744316?host=hh.ru",
+    "alternate_url": "https://hh.ru/vacancy/131744316",
+    "relations": [],
+    "employer": {
+      "id": "5050306",
+      "name": "IT_One",
+      "url": "https://api.hh.ru/employers/5050306",
+      "alternate_url": "https://hh.ru/employer/5050306",
+      "logo_urls": {
+        "original": "https://img.hhcdn.ru/employer-logo-original/1409973.png",
+        "90": "https://img.hhcdn.ru/employer-logo/7259552.png",
+        "240": "https://img.hhcdn.ru/employer-logo/7259553.png"
+      },
+      "vacancies_url": "https://api.hh.ru/vacancies?employer_id=5050306",
+      "country_id": 1,
+      "accredited_it_employer": false,
+      "trusted": true
+    },
+    "snippet": {
+      "requirement": null,
+      "responsibility": "Требования: ​​​​​​​​​​​​​​ проектирование и разработка продакшн-систем с использованием <highlighttext>Python</highlighttext> 3.12+ для AI-агентов и LLM моделей. "
+    },
+    "contacts": null,
+    "schedule": {
+      "id": "fullDay",
+      "name": "Полный день"
+    },
+    "working_days": [],
+    "working_time_intervals": [],
+    "working_time_modes": [],
+    "accept_temporary": false,
+    "fly_in_fly_out_duration": [],
+    "work_format": [
+      {
+        "id": "HYBRID",
+        "name": "Гибрид"
+      }
+    ],
+    "working_hours": [
+      {
+        "id": "HOURS_8",
+        "name": "8 часов"
+      }
+    ],
+    "work_schedule_by_days": [
+      {
+        "id": "FIVE_ON_TWO_OFF",
+        "name": "5/2"
+      }
+    ],
+    "accept_labor_contract": true,
+    "civil_law_contracts": [],
+    "night_shifts": false,
+    "professional_roles": [
+      {
+        "id": "96",
+        "name": "Программист, разработчик"
+      }
+    ],
+    "accept_incomplete_resumes": false,
+    "experience": {
+      "id": "between3And6",
+      "name": "От 3 до 6 лет"
+    },
+    "employment": {
+      "id": "full",
+      "name": "Полная занятость"
+    },
+    "employment_form": {
+      "id": "FULL",
+      "name": "Полная"
+    },
+    "internship": false,
+    "adv_response_url": null,
+    "is_adv_vacancy": false,
+    "adv_context": null
+  }
+]
