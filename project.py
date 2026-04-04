@@ -11,7 +11,7 @@ params = {
 all_vacancies = []
 page = 0
 
-while len(all_vacancies) < 50:  # собираем 50 вакансий
+while len(all_vacancies) < 50:
     params["page"] = page
     print(f"Загружаю страницу {page + 1}...")
     
@@ -24,7 +24,6 @@ while len(all_vacancies) < 50:  # собираем 50 вакансий
     for vacancy in data['items']:
         title = vacancy["name"].lower()
         if "python" in title:
-            # Безопасно получаем зарплату
             salary_data = vacancy.get("salary")
             salary_from = None
             salary_currency = None
@@ -44,8 +43,6 @@ while len(all_vacancies) < 50:  # собираем 50 вакансий
     page += 1
 
 print(f"\n✅ Найдено {len(all_vacancies)} Python-вакансий")
-
-# Сохраняем в JSON
 with open("vacancies.json", "w", encoding="utf-8") as f:
     json.dump(all_vacancies, f, ensure_ascii=False, indent=2)
 
